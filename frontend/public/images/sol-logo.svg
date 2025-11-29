@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40">
+  <rect width="120" height="40" rx="6" fill="var(--brand-navy)" />
+  <circle cx="28" cy="20" r="10" fill="var(--brand-gold)" />
+  <path d="M45 10 L55 20 L45 30 Z" fill="var(--brand-red)" />
+  <text x="70" y="25" font-family="Inter, Arial, sans-serif" font-size="12" fill="var(--white)">Sol Cambio</text>
+</svg>

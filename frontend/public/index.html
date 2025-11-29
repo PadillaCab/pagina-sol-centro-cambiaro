@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Del Sol Centro Cambiario - Casa de cambio en Mexicali"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <title>Del Sol Centro Cambiario</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- CRITICAL FIX: Override forzado para header fijo -->
+    <style>
+   
+      
+      /* Prevenir que body tenga scroll horizontal */
+      body {
+        overflow-x: hidden !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      
+      /* Asegurar que el contenedor principal permita scroll */
+      #root {
+        position: relative !important;
+        width: 100% !important;
+        overflow-x: hidden !important;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>Necesitas habilitar JavaScript para ejecutar esta aplicación.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
